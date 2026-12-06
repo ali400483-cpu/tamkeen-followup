@@ -1,0 +1,1 @@
+window.TF_CONFIG = {"url": "https://tuojlwdfqoiohkkcuqqj.supabase.co", "key": "sb_publishable_6ohoPmG4cUZslRgMtV15rw_2KSMU5Lr"};
