@@ -1,5 +1,4 @@
-use strict';
-const $=id=>document.getElementById(id), db=supabase.createClient(TF_CONFIG.url,TF_CONFIG.key,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,storageKey:'tamkeen-followup-auth'}});let profile;
+'use strict';const $=id=>document.getElementById(id), db=supabase.createClient(TF_CONFIG.url,TF_CONFIG.key,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,storageKey:'tamkeen-followup-auth'}});let profile;
 const el=(tag,text,parent)=>{const n=document.createElement(tag);if(text!=null)n.textContent=text;if(parent)parent.append(n);return n};
 const result=async p=>{const r=await p;if(r.error)throw r.error;return r.data};
 const rpc=(name,args={})=>result(db.rpc(name,args));
